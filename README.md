@@ -15,5 +15,5 @@ Features
 ""Stay out of PvP or Abyss Trails, otherwise, you will be reported.""
 
 A ReadME file is included in the package.
-In this version, the menu is included directly within the payload.dll, no external test.lua file is loaded.
+
 
